@@ -1,0 +1,25 @@
+{
+  "name": "@epsimo/lead-enrichment-campaign",
+  "version": "1.0.0",
+  "description": "End-to-end B2B lead enrichment pipeline. Extracts missing emails from LinkedIn profiles using Apify, syncs them back to LeadGenius CRM, and pushes the enriched prospects to a Woodpecker email campaign.",
+  "main": "scripts/run_apify.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "lead",
+    "enrichment",
+    "apify",
+    "leadgenius",
+    "woodpecker",
+    "automation"
+  ],
+  "author": "EpsimoAI",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
